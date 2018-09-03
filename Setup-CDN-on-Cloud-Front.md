@@ -32,4 +32,14 @@ This will setup your build js files to fetch from the CND, and in local developm
 Additional Resources:
 
 * http://whitenoise.evans.io/en/stable/django.html?highlight=cloudfront#instructions-for-amazon-cloudfront
-* [Restrict Cloudfront to Static Files](http://whitenoise.evans.io/en/stable/django.html?highlight=cloudfront#restricting-cloudfront)wjh
+* [Restrict Cloudfront to Static Files](http://whitenoise.evans.io/en/stable/django.html?highlight=cloudfront#restricting-cloudfront)
+
+# Screenshots
+
+![image](https://user-images.githubusercontent.com/9513968/45001995-63df3200-afa0-11e8-8f60-23d52ea3c628.png)
+
+![image](https://user-images.githubusercontent.com/9513968/45002002-6e99c700-afa0-11e8-862a-c64ddaad7cf3.png)
+
+![image](https://user-images.githubusercontent.com/9513968/45002014-81ac9700-afa0-11e8-839a-e05d5d1eaa03.png)
+
+
